@@ -24,11 +24,15 @@ Deze fout betekent dat in de heading-structuur vande pagina (zoals h1, h2, h3, e
 
 ##  Handmatige tests
 ### test de website met je keyboard
-als ik op tab klik is er in het begin een duidelijke volgorde het begint boven en gaat van links naar rechts, maar als ik soms op tab klik gebeurt er niks. dit kan offscreen content. 
+als ik op tab klik is er in het begin een duidelijke volgorde het begint boven en gaat van links naar rechts, maar als ik soms op tab klik gebeurt er niks in de focus. dit kan offscreen content zijn. 
 
 ### Test with a screen reader
+als ik de voiceover aan zet dan geeft het duidelijk aan waar de focus is. en de offscreen content van de vorige test wordt aangegeven als afbeeldingen. er wordt duidelijk aangegeven wanneer je op een link bent, maar op sommige links kan ik niet klikken. en de knop van cadeaubon kopen zegt de voice over iets anders dan cadeaubon. 
+
+
 img hebben geen alt. 
-de website is verdeeld in een header, main en footer
+de website is verdeeld in landmark elements: een header, main en footer  
+de website heeft alleen een h6. 
 
 
 
