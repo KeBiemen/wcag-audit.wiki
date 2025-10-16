@@ -29,8 +29,10 @@ als ik op tab klik is er in het begin een duidelijke volgorde het begint boven e
 ### Test with a screen reader
 als ik de voiceover aan zet dan geeft het duidelijk aan waar de focus is. en de offscreen content van de vorige test wordt aangegeven als afbeeldingen. er wordt duidelijk aangegeven wanneer je op een link bent, maar op sommige links kan ik niet klikken. en de knop van cadeaubon kopen zegt de voice over iets anders dan cadeaubon. 
 
+### interactive elements 
+img hebben geen alt. buttons zijn duidelijk klikbaar als je er boven hovert verandert de vormgeving. 
 
-img hebben geen alt. 
+### headings and landmarks
 de website is verdeeld in landmark elements: een header, main en footer  
 de website heeft alleen een h6. 
 
